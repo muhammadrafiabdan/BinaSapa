@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface">#FFF9F0</color>
+    <color name="surface_alt">#FFFFFF</color>
+    <color name="surface_muted">#F5ECE0</color>
+    <color name="surface_transparent">#00FFF9F0</color>
+
+    <color name="primary">#D4845A</color>
+    <color name="primary_pressed">#C2734A</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#7A9E7E</color>
+    <color name="secondary_tint_10">#1A7A9E7E</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="accent">#B8A9C9</color>
+    <color name="accent_tint_10">#1AB8A9C9</color>
+    <color name="accent_tint_20">#33B8A9C9</color>
+    <color name="accent_tint_60">#99B8A9C9</color>
+    <color name="on_accent">#FFFFFF</color>
+
+    <color name="on_surface">#5C4E4D</color>
+    <color name="on_surface_variant">#9E8E8B</color>
+
+    <color name="error">#C8665B</color>
+    <color name="error_tint_10">#1AC8665B</color>
+
+    <color name="bg_canvas">#FFF9F0</color>
+    <color name="bg_screen">#FFF9F0</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="border_subtle">#F5ECE0</color>
+
+    <color name="brand_primary">#D4845A</color>
+    <color name="primary_teal">#D4845A</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="accent_warm">#D4845A</color>
+
+    <color name="alert_danger">#C8665B</color>
+    <color name="status_danger">#C8665B</color>
+    <color name="danger_red">#C8665B</color>
+    <color name="danger_red_soft">#1AC8665B</color>
+
+    <color name="text_primary">#5C4E4D</color>
+    <color name="text_secondary">#9E8E8B</color>
+    <color name="nav_inactive">#9E8E8B</color>
+</resources>
